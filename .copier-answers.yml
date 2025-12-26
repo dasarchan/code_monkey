@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v4.5.1
+_src_path: https://github.com/jupyterlab/extension-template
+author_email: creeksidedas@gmail.com
+author_name: Archan Das
+has_ai_rules: false
+has_binder: true
+has_settings: true
+kind: frontend-and-server
+labextension_name: data_monkey
+project_short_description: A JupyterLab extension for data monkeys
+python_name: data_monkey
+repository: https://github.com/dasarchan/code_monkey.git
+test: true
+
